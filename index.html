@@ -1,0 +1,1483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0c1e33" />
+<title>Sandler Heating & Air Conditioning — Marysville & Yuba City HVAC | 27 Years Family Owned</title>
+<meta name="description" content="Family-owned HVAC contractor serving Marysville, Yuba City, and the North Valley for 27 years. American Standard, Mitsubishi & Quiet Cool dealer. Furnace and AC repair, installation, and maintenance. Free estimates. Call (530) 276-3755. CSLB #1014159." />
+<meta name="keywords" content="HVAC Marysville, Yuba City furnace repair, AC installation, Sandler HVAC, ductless mini split, American Standard dealer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    /* Core palette — cool/warm HVAC temperature spectrum */
+    --navy:#0c1e33;
+    --navy-2:#132c49;
+    --navy-3:#1a3a5c;
+    --ink:#050d18;
+    --paper:#f7f9fc;
+    --paper-2:#eef2f8;
+    --line:rgba(255,255,255,.08);
+    --line-dark:rgba(12,30,51,.1);
+    --mute:#64748b;
+    --mute-light:#94a3b8;
+
+    /* Dual accent system: cool = trust, warm = action */
+    --cool:#0ea5e9;        /* sky / cold side */
+    --cool-2:#38bdf8;
+    --cool-soft:rgba(14,165,233,.12);
+    --warm:#f59e0b;        /* amber / heat side */
+    --warm-2:#fbbf24;
+    --warm-soft:rgba(245,158,11,.14);
+    --warm-deep:#d97706;
+
+    --ok:#10b981;
+    --shadow:0 30px 80px -20px rgba(12,30,51,.35);
+    --shadow-sm:0 10px 30px -12px rgba(12,30,51,.2);
+    --r:14px;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Plus Jakarta Sans',-apple-system,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    font-weight:400;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer;border:0;background:none}
+  h1,h2,h3,h4,h5{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;line-height:1;letter-spacing:-.02em}
+
+  .wrap{width:min(1200px,92%);margin:0 auto}
+
+  /* ================= UTILITY BAR ================= */
+  .utility{
+    background:var(--ink);
+    color:#a9b4c4;
+    font-size:12.5px;
+    padding:10px 0;
+    border-bottom:1px solid var(--line);
+    font-weight:500;
+  }
+  .utility .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .utility .badges{display:flex;gap:22px;flex-wrap:wrap}
+  .utility .badges span{display:inline-flex;align-items:center;gap:7px}
+  .utility .badges svg{width:14px;height:14px;color:var(--warm-2)}
+  .utility .hours{color:#a9b4c4}
+  .utility .hours .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px rgba(16,185,129,.25);margin-right:6px;vertical-align:middle;animation:pulse-green 2s infinite}
+  @keyframes pulse-green{0%,100%{box-shadow:0 0 0 3px rgba(16,185,129,.25)}50%{box-shadow:0 0 0 6px rgba(16,185,129,.1)}}
+  .utility .hours strong{color:#fff}
+  @media(max-width:720px){.utility .hours{display:none}}
+
+  /* ================= HEADER ================= */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(12,30,51,.92);
+    backdrop-filter:saturate(160%) blur(14px);
+    -webkit-backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid var(--line);
+    color:#fff;
+  }
+  header .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo-mark{
+    position:relative;width:46px;height:46px;border-radius:12px;
+    background:linear-gradient(140deg,var(--cool) 0%,var(--cool) 45%,var(--warm) 55%,var(--warm-deep) 100%);
+    display:grid;place-items:center;
+    box-shadow:0 12px 30px -10px rgba(14,165,233,.5),inset 0 1px 0 rgba(255,255,255,.3);
+    flex-shrink:0;
+    overflow:hidden;
+  }
+  .logo-mark svg{width:26px;height:26px;color:#fff;position:relative;z-index:2;filter:drop-shadow(0 1px 2px rgba(0,0,0,.3))}
+  .logo-mark::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.3),transparent 60%);
+  }
+  .logo-text b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:19px;letter-spacing:-.02em;display:block;line-height:1;color:#fff}
+  .logo-text span{font-size:10.5px;color:#94a3b8;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+
+  nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+  nav a{font-size:14px;font-weight:500;color:#cbd5e1;transition:color .2s}
+  nav a:hover{color:var(--warm-2)}
+
+  .nav-cta{display:flex;align-items:center;gap:14px}
+  .call-link{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:'Bricolage Grotesque',sans-serif;font-size:17px;font-weight:700;
+    color:#fff;padding:6px 0;
+  }
+  .call-link svg{width:18px;height:18px;color:var(--warm)}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:12px 22px;border-radius:999px;font-weight:700;font-size:13.5px;
+    letter-spacing:.02em;
+    transition:transform .2s,box-shadow .2s,background .2s;
+    white-space:nowrap;
+    font-family:'Plus Jakarta Sans',sans-serif;
+  }
+  .btn-warm{
+    background:linear-gradient(135deg,var(--warm) 0%,var(--warm-deep) 100%);
+    color:#fff;
+    box-shadow:0 10px 30px -8px rgba(245,158,11,.55);
+  }
+  .btn-warm:hover{transform:translateY(-2px);box-shadow:0 16px 40px -8px rgba(245,158,11,.7)}
+
+  .btn-cool{
+    background:linear-gradient(135deg,var(--cool) 0%,#0284c7 100%);
+    color:#fff;
+    box-shadow:0 10px 30px -8px rgba(14,165,233,.55);
+  }
+  .btn-cool:hover{transform:translateY(-2px);box-shadow:0 16px 40px -8px rgba(14,165,233,.7)}
+
+  .btn-ghost{
+    border:1px solid rgba(255,255,255,.22);
+    color:#fff;
+    background:rgba(255,255,255,.04);
+  }
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:var(--navy-2)}
+
+  .btn-lg{padding:18px 32px;font-size:14.5px}
+
+  @media(max-width:960px){
+    nav{display:none}
+    .call-link span{display:none}
+    header .wrap{padding:12px 0}
+  }
+
+  /* ================= HERO ================= */
+  .hero{
+    position:relative;color:#fff;
+    background:
+      radial-gradient(1400px 600px at 90% -10%,rgba(245,158,11,.22),transparent 60%),
+      radial-gradient(1000px 700px at 0% 100%,rgba(14,165,233,.18),transparent 60%),
+      linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%);
+    overflow:hidden;
+    padding:80px 0 100px;
+  }
+  /* ambient grid overlay */
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+    background-size:72px 72px;
+    mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%);
+  }
+  /* floating temperature arc decoration */
+  .hero::after{
+    content:"";
+    position:absolute;
+    right:-200px;top:-200px;
+    width:700px;height:700px;
+    border-radius:50%;
+    background:
+      conic-gradient(from 180deg at 50% 50%,
+        transparent 0deg,
+        rgba(14,165,233,.15) 45deg,
+        rgba(14,165,233,.08) 90deg,
+        transparent 135deg,
+        transparent 225deg,
+        rgba(245,158,11,.1) 270deg,
+        rgba(245,158,11,.18) 315deg,
+        transparent 360deg);
+    filter:blur(40px);
+    pointer-events:none;
+  }
+
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;z-index:2}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:8px 16px;border-radius:999px;
+    background:rgba(14,165,233,.12);
+    border:1px solid rgba(14,165,233,.35);
+    color:#7dd3fc;
+    font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+    margin-bottom:24px;
+  }
+  .eyebrow::before{
+    content:"";width:7px;height:7px;border-radius:50%;
+    background:var(--cool);
+    box-shadow:0 0 0 4px rgba(14,165,233,.25);
+    animation:pulse-blue 2s infinite;
+  }
+  @keyframes pulse-blue{0%,100%{box-shadow:0 0 0 4px rgba(14,165,233,.25)}50%{box-shadow:0 0 0 8px rgba(14,165,233,.1)}}
+
+  h1.headline{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:800;
+    font-size:clamp(42px,6.5vw,80px);
+    line-height:.95;
+    letter-spacing:-.03em;
+    margin-bottom:26px;
+    color:#fff;
+  }
+  h1.headline .warm{
+    background:linear-gradient(135deg,var(--warm-2),var(--warm));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    display:inline-block;
+  }
+  h1.headline .cool{
+    background:linear-gradient(135deg,var(--cool-2),var(--cool));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    display:inline-block;
+  }
+
+  .hero-sub{
+    font-size:18px;
+    color:#cbd5e1;
+    max-width:560px;
+    margin-bottom:36px;
+    line-height:1.65;
+  }
+
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:42px}
+
+  .trust-row{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+    padding-top:34px;
+    border-top:1px solid var(--line);
+  }
+  .trust-item{
+    display:flex;align-items:center;gap:12px;
+    font-size:12px;color:#cbd5e1;
+  }
+  .trust-item .ti-ico{
+    width:36px;height:36px;border-radius:10px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    display:grid;place-items:center;flex-shrink:0;
+  }
+  .trust-item svg{width:18px;height:18px;color:var(--warm-2)}
+  .trust-item b{
+    display:block;color:#fff;
+    font-size:18px;font-family:'Bricolage Grotesque',sans-serif;
+    letter-spacing:-.01em;line-height:1;
+    margin-bottom:3px;
+  }
+  .trust-item small{font-size:10.5px;color:#94a3b8;letter-spacing:.03em;text-transform:uppercase;font-weight:500}
+
+  /* Quote card */
+  .quote-card{
+    background:#fff;
+    color:var(--ink);
+    border-radius:22px;
+    padding:34px 32px;
+    box-shadow:var(--shadow);
+    border:1px solid rgba(255,255,255,.1);
+    position:relative;
+  }
+  .quote-card::before{
+    content:"";position:absolute;inset:-2px;border-radius:22px;
+    background:linear-gradient(135deg,var(--warm) 0%,transparent 40%,transparent 60%,var(--cool) 100%);
+    z-index:-1;filter:blur(24px);opacity:.35;
+  }
+  .quote-card .qc-head{display:flex;align-items:center;gap:12px;margin-bottom:4px}
+  .quote-card .qc-head .ribbon{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:5px 11px;border-radius:999px;
+    background:var(--warm-soft);
+    color:var(--warm-deep);
+    font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  }
+  .quote-card .qc-head .ribbon::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--warm)}
+  .quote-card h3{font-size:30px;margin-bottom:6px;color:var(--navy)}
+  .quote-card .qsub{color:#64748b;font-size:14px;margin-bottom:24px}
+
+  .field{margin-bottom:13px}
+  .field label{
+    display:block;
+    font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    color:#64748b;margin-bottom:6px;
+  }
+  .field input,.field select,.field textarea{
+    width:100%;padding:14px 15px;
+    border:1.5px solid #e2e8f0;border-radius:10px;
+    font:inherit;font-size:15px;
+    background:#f8fafc;
+    transition:border .2s,background .2s,box-shadow .2s;
+    color:var(--ink);
+    font-family:'Plus Jakarta Sans',sans-serif;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none;
+    border-color:var(--cool);
+    background:#fff;
+    box-shadow:0 0 0 4px rgba(14,165,233,.12);
+  }
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .quote-card .btn{width:100%;margin-top:10px;padding:16px}
+  .quote-card .finefoot{
+    text-align:center;font-size:12px;color:#64748b;
+    margin-top:16px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;
+  }
+  .quote-card .finefoot b{color:var(--warm-deep)}
+
+  @media(max-width:960px){
+    .hero{padding:56px 0 130px}
+    .hero .wrap{grid-template-columns:1fr;gap:44px}
+    .quote-card{padding:28px 24px}
+    h1.headline{font-size:44px}
+    .trust-row{grid-template-columns:repeat(2,1fr);gap:18px}
+  }
+
+  /* ================= TRUST STRIP ================= */
+  .strip{
+    background:var(--ink);
+    color:#cbd5e1;
+    padding:24px 0;
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .strip .wrap{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    gap:26px;
+    align-items:center;
+  }
+  .strip-item{
+    display:flex;align-items:center;gap:14px;
+    font-size:13px;letter-spacing:.02em;font-weight:600;
+  }
+  .strip-item .si-ico{
+    width:38px;height:38px;border-radius:10px;
+    background:rgba(14,165,233,.12);
+    display:grid;place-items:center;
+  }
+  .strip-item svg{width:20px;height:20px;color:var(--cool-2)}
+  .strip-item b{color:#fff;display:block;font-size:14px}
+  .strip-item small{display:block;color:#94a3b8;font-size:11px;font-weight:500}
+
+  /* ================= SECTIONS ================= */
+  section.block{padding:110px 0}
+  section.block.tight{padding:80px 0}
+  .sec-head{max-width:760px;margin-bottom:60px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head .kicker{
+    display:inline-block;color:var(--warm-deep);
+    font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+    margin-bottom:16px;
+    padding-left:36px;position:relative;
+  }
+  .sec-head .kicker::before{
+    content:"";position:absolute;left:0;top:50%;
+    width:26px;height:2px;
+    background:var(--warm);
+  }
+  .sec-head.center .kicker{padding-left:0}
+  .sec-head.center .kicker::before{display:none}
+  .sec-head h2{
+    font-size:clamp(34px,5vw,56px);
+    margin-bottom:18px;
+    color:var(--navy);
+    line-height:1;
+  }
+  .sec-head p{color:#475569;font-size:17px;max-width:620px;line-height:1.6}
+  .sec-head.center p{margin-left:auto;margin-right:auto}
+
+  section.dark{background:var(--navy)}
+  section.dark .sec-head h2{color:#fff}
+  section.dark .sec-head p{color:#94a3b8}
+  section.dark .sec-head .kicker{color:var(--warm-2)}
+  section.dark .sec-head .kicker::before{background:var(--warm-2)}
+
+  /* ================= SERVICES ================= */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{
+    position:relative;
+    background:#fff;
+    border:1px solid #e2e8f0;
+    border-radius:20px;
+    padding:34px 30px;
+    transition:transform .3s cubic-bezier(.4,0,.2,1),box-shadow .3s,border-color .3s;
+    overflow:hidden;
+  }
+  .svc::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--cool),var(--warm));
+    transform:scaleX(0);transform-origin:left;
+    transition:transform .4s cubic-bezier(.4,0,.2,1);
+  }
+  .svc:hover{
+    transform:translateY(-6px);
+    box-shadow:0 30px 60px -24px rgba(12,30,51,.25);
+    border-color:transparent;
+  }
+  .svc:hover::before{transform:scaleX(1)}
+
+  .svc .ico{
+    width:58px;height:58px;border-radius:15px;
+    display:grid;place-items:center;
+    margin-bottom:22px;
+    position:relative;
+    overflow:hidden;
+  }
+  .svc .ico.cool{background:var(--cool-soft);color:var(--cool)}
+  .svc .ico.warm{background:var(--warm-soft);color:var(--warm-deep)}
+  .svc .ico svg{width:28px;height:28px;position:relative;z-index:2}
+
+  .svc h3{font-size:22px;margin-bottom:12px;color:var(--navy);line-height:1.2}
+  .svc p{color:#64748b;font-size:14.5px;margin-bottom:20px;line-height:1.6}
+  .svc .more{
+    font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--warm-deep);
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .svc .more::after{content:"→";transition:transform .2s}
+  .svc:hover .more::after{transform:translateX(4px)}
+
+  @media(max-width:900px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.services-grid{grid-template-columns:1fr}}
+
+  /* ================= BRANDS STRIP ================= */
+  .brands{
+    background:#fff;
+    padding:56px 0;
+    border-top:1px solid var(--line-dark);
+    border-bottom:1px solid var(--line-dark);
+  }
+  .brands-label{
+    text-align:center;
+    font-size:11px;
+    letter-spacing:.24em;
+    text-transform:uppercase;
+    color:var(--mute);
+    font-weight:700;
+    margin-bottom:32px;
+  }
+  .brands-row{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:40px;
+  }
+  .brand-item{
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+    text-align:center;
+  }
+  .brand-item .bname{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:800;font-size:26px;
+    color:var(--navy);letter-spacing:-.02em;
+  }
+  .brand-item .btag{
+    font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;
+    color:var(--mute);font-weight:600;
+  }
+  .brand-item.special .bname{
+    background:linear-gradient(135deg,var(--cool),var(--warm));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+
+  /* ================= WHY US ================= */
+  .why-wrap{
+    display:grid;
+    grid-template-columns:1fr 1.1fr;
+    gap:80px;
+    align-items:center;
+  }
+  .why-stats{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+  }
+  .stat-card{
+    background:var(--navy-2);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:30px 26px;
+    position:relative;
+    overflow:hidden;
+  }
+  .stat-card::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:2px;
+    background:linear-gradient(90deg,var(--cool),var(--warm));
+  }
+  .stat-card:nth-child(1){grid-column:1;grid-row:1}
+  .stat-card:nth-child(2){grid-column:2;grid-row:1;margin-top:30px}
+  .stat-card:nth-child(3){grid-column:1;grid-row:2;margin-top:-10px}
+  .stat-card:nth-child(4){grid-column:2;grid-row:2;margin-top:20px}
+
+  .stat-card .big{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:800;font-size:52px;
+    color:#fff;line-height:.9;margin-bottom:8px;
+    letter-spacing:-.03em;
+  }
+  .stat-card .big.warm{background:linear-gradient(135deg,var(--warm-2),var(--warm));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat-card .big.cool{background:linear-gradient(135deg,var(--cool-2),var(--cool));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat-card .lbl{
+    font-size:12px;color:#94a3b8;
+    letter-spacing:.08em;text-transform:uppercase;font-weight:600;
+  }
+  .stat-card .desc{
+    font-size:13px;color:#cbd5e1;margin-top:10px;line-height:1.5;
+  }
+
+  .why-list{display:grid;gap:24px}
+  .why-item{
+    display:flex;gap:20px;
+    padding-bottom:24px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .why-item:last-child{border-bottom:0;padding-bottom:0}
+  .why-num{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:800;font-size:30px;
+    color:var(--warm-2);
+    line-height:1;min-width:56px;
+    letter-spacing:-.02em;
+  }
+  .why-item h4{
+    font-size:22px;margin-bottom:8px;color:#fff;
+    font-family:'Bricolage Grotesque',sans-serif;
+    line-height:1.15;
+  }
+  .why-item p{color:#94a3b8;font-size:14.5px;line-height:1.6}
+
+  @media(max-width:960px){
+    .why-wrap{grid-template-columns:1fr;gap:60px}
+    .stat-card:nth-child(n){grid-column:auto;grid-row:auto;margin-top:0}
+  }
+
+  /* ================= PROCESS ================= */
+  .process{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:26px;position:relative;
+  }
+  .step{
+    background:#fff;
+    border-radius:20px;
+    padding:40px 32px 34px;
+    border:1px solid #e2e8f0;
+    position:relative;
+    transition:transform .3s,box-shadow .3s;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+  .step-n{
+    position:absolute;top:-24px;left:32px;
+    width:56px;height:56px;border-radius:15px;
+    background:linear-gradient(135deg,var(--navy),var(--navy-2));
+    color:var(--warm-2);
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:800;font-size:26px;
+    display:grid;place-items:center;
+    box-shadow:0 14px 30px -8px rgba(12,30,51,.4);
+    border:1px solid rgba(255,255,255,.08);
+  }
+  .step h3{font-size:24px;margin:22px 0 12px;color:var(--navy)}
+  .step p{color:#64748b;font-size:14.5px;line-height:1.6}
+  @media(max-width:800px){.process{grid-template-columns:1fr;gap:40px}}
+
+  /* ================= SPECIALS ================= */
+  .specials-section{
+    background:
+      radial-gradient(1000px 400px at 20% 50%,rgba(14,165,233,.06),transparent),
+      radial-gradient(1000px 400px at 80% 50%,rgba(245,158,11,.08),transparent),
+      var(--paper-2);
+    padding:90px 0;
+  }
+  .specials-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;margin-top:50px;
+  }
+  .special{
+    background:#fff;
+    border:2px dashed #cbd5e1;
+    border-radius:16px;
+    padding:26px 24px;
+    position:relative;
+    transition:border-color .2s,transform .2s;
+  }
+  .special:hover{border-color:var(--warm);transform:translateY(-3px)}
+  .special .amount{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:800;font-size:38px;
+    color:var(--warm-deep);
+    line-height:1;margin-bottom:8px;
+    letter-spacing:-.02em;
+  }
+  .special .on{font-size:13px;color:var(--navy);font-weight:600;line-height:1.4}
+  .special .fine{font-size:11px;color:var(--mute);margin-top:12px;text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+  .special .stamp{
+    position:absolute;top:-12px;right:18px;
+    background:var(--warm);color:#fff;
+    padding:5px 12px;border-radius:999px;
+    font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    box-shadow:0 8px 20px -6px rgba(245,158,11,.5);
+  }
+
+  /* ================= CTA BANNER ================= */
+  .cta-banner{
+    position:relative;
+    color:#fff;padding:80px 0;
+    overflow:hidden;
+    background:linear-gradient(135deg,var(--warm) 0%,var(--warm-deep) 100%);
+  }
+  .cta-banner::before{
+    content:"";position:absolute;inset:0;
+    background-image:
+      repeating-linear-gradient(-45deg,rgba(0,0,0,.08) 0 2px,transparent 2px 28px);
+    opacity:.5;
+  }
+  .cta-banner::after{
+    content:"";position:absolute;
+    right:-150px;top:50%;transform:translateY(-50%);
+    width:500px;height:500px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.15),transparent 60%);
+    pointer-events:none;
+  }
+  .cta-banner .wrap{
+    position:relative;z-index:2;
+    display:flex;justify-content:space-between;align-items:center;
+    gap:30px;flex-wrap:wrap;
+  }
+  .cta-banner h2{font-size:clamp(32px,5vw,52px);max-width:660px;color:#fff;line-height:1}
+  .cta-banner p{font-size:16px;margin-top:12px;opacity:.92;max-width:540px;line-height:1.5}
+  .cta-banner .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .cta-banner .btn-dark{background:var(--navy);color:#fff}
+  .cta-banner .btn-white{background:#fff;color:var(--navy);font-weight:700}
+
+  /* ================= SERVICE AREA ================= */
+  .area-section{background:#fff;padding:100px 0}
+  .area{
+    background:var(--navy);
+    border-radius:24px;
+    padding:50px 50px;
+    display:grid;grid-template-columns:1.1fr 1fr;
+    gap:50px;align-items:center;
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .area::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 20% 30%,rgba(14,165,233,.15),transparent 50%),
+      radial-gradient(circle at 80% 70%,rgba(245,158,11,.1),transparent 50%);
+    pointer-events:none;
+  }
+  .area > div{position:relative;z-index:2}
+  .area .kicker{
+    display:inline-block;color:var(--warm-2);
+    font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  .area h3{
+    font-size:36px;margin-bottom:14px;color:#fff;
+    font-family:'Bricolage Grotesque',sans-serif;
+  }
+  .area p{color:#cbd5e1;margin-bottom:24px;line-height:1.6}
+  .area-list{display:flex;flex-wrap:wrap;gap:8px}
+  .area-list span{
+    padding:8px 14px;
+    background:rgba(14,165,233,.12);
+    border:1px solid rgba(14,165,233,.3);
+    color:#7dd3fc;
+    border-radius:999px;
+    font-size:13px;font-weight:600;
+  }
+  .area-visual{
+    aspect-ratio:1/1;border-radius:20px;
+    background:
+      radial-gradient(circle at 50% 50%,rgba(245,158,11,.22) 0%,transparent 55%),
+      repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 42px),
+      repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 42px),
+      rgba(5,13,24,.5);
+    border:1px solid rgba(255,255,255,.08);
+    display:grid;place-items:center;
+    position:relative;
+  }
+  .pin{
+    width:30px;height:30px;border-radius:50% 50% 50% 0;
+    background:var(--warm);
+    transform:rotate(-45deg);
+    box-shadow:
+      0 0 0 10px rgba(245,158,11,.18),
+      0 12px 36px -6px rgba(245,158,11,.6);
+    animation:pulse-pin 2.4s infinite;
+  }
+  @keyframes pulse-pin{
+    0%,100%{box-shadow:0 0 0 10px rgba(245,158,11,.18),0 12px 36px -6px rgba(245,158,11,.6)}
+    50%{box-shadow:0 0 0 18px rgba(245,158,11,.05),0 12px 36px -6px rgba(245,158,11,.6)}
+  }
+  .pin::after{
+    content:"";position:absolute;inset:6px;
+    border-radius:50% 50% 50% 0;background:rgba(255,255,255,.25);
+  }
+  @media(max-width:900px){
+    .area{grid-template-columns:1fr;padding:40px 32px}
+    .area-visual{max-width:380px;margin:0 auto;width:100%}
+  }
+
+  /* ================= TESTIMONIALS ================= */
+  .trust-proof-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+  }
+  .proof-card{
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:40px 32px;
+    text-align:center;
+    transition:border-color .3s,transform .3s;
+  }
+  .proof-card:hover{border-color:var(--warm-soft);transform:translateY(-4px)}
+  .proof-ico{
+    width:70px;height:70px;margin:0 auto 20px;
+    border-radius:18px;
+    background:linear-gradient(135deg,var(--cool-soft),var(--warm-soft));
+    display:grid;place-items:center;
+  }
+  .proof-ico svg{width:32px;height:32px;color:var(--warm-2)}
+  .proof-card h4{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-size:22px;color:#fff;margin-bottom:10px;
+    letter-spacing:.02em;
+  }
+  .proof-card p{color:#94a3b8;font-size:14px;line-height:1.6}
+  @media(max-width:800px){.trust-proof-grid{grid-template-columns:1fr}}
+
+  /* ================= FAQ ================= */
+  .faq-section{background:var(--paper-2);padding:100px 0}
+  .faq-grid{
+    display:grid;grid-template-columns:1fr 1.3fr;
+    gap:60px;align-items:start;
+  }
+  .faq-list{display:grid;gap:12px}
+  details.faq{
+    background:#fff;
+    border:1px solid #e2e8f0;
+    border-radius:14px;
+    padding:22px 26px;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details.faq:hover{border-color:#cbd5e1}
+  details.faq[open]{
+    border-color:var(--warm);
+    box-shadow:0 12px 30px -10px rgba(245,158,11,.15);
+  }
+  details.faq summary{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:700;
+    font-size:17px;
+    color:var(--navy);
+    cursor:pointer;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    line-height:1.3;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{
+    content:"+";
+    font-family:'Plus Jakarta Sans',sans-serif;
+    font-size:26px;
+    color:var(--warm-deep);
+    transition:transform .3s cubic-bezier(.4,0,.2,1);
+    font-weight:300;
+    flex-shrink:0;
+    width:28px;height:28px;display:grid;place-items:center;
+  }
+  details.faq[open] summary::after{transform:rotate(45deg)}
+  details.faq p{
+    color:#64748b;font-size:14.5px;
+    margin-top:14px;line-height:1.65;
+  }
+  @media(max-width:960px){.faq-grid{grid-template-columns:1fr;gap:40px}}
+
+  /* ================= FOOTER ================= */
+  footer{
+    background:var(--ink);
+    color:#94a3b8;
+    padding:80px 0 110px;
+    border-top:1px solid var(--line);
+  }
+  .foot{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr 1fr;
+    gap:50px;margin-bottom:56px;
+  }
+  .foot h5{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:700;font-size:15px;
+    color:#fff;margin-bottom:20px;
+    letter-spacing:0;
+  }
+  .foot ul{list-style:none;display:grid;gap:11px;font-size:14px}
+  .foot a{color:#94a3b8;transition:color .2s}
+  .foot a:hover{color:var(--warm-2)}
+  .foot-logo{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+  .foot p{font-size:14px;line-height:1.7;margin-bottom:20px;color:#94a3b8}
+  .contact-line{
+    display:flex;align-items:center;gap:11px;
+    font-size:14px;margin-bottom:10px;
+  }
+  .contact-line svg{width:16px;height:16px;color:var(--warm);flex-shrink:0}
+  .contact-line a{color:#fff;font-weight:600}
+  .contact-line a:hover{color:var(--warm-2)}
+
+  .copy{
+    border-top:1px solid var(--line);
+    padding-top:28px;
+    display:flex;justify-content:space-between;
+    font-size:12px;flex-wrap:wrap;gap:12px;
+    color:#64748b;
+  }
+  @media(max-width:880px){.foot{grid-template-columns:1fr 1fr;gap:40px}}
+  @media(max-width:500px){.foot{grid-template-columns:1fr}}
+
+  /* ================= MOBILE STICKY BAR ================= */
+  .mobile-bar{
+    display:none;
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:rgba(12,30,51,.96);
+    backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+    border-top:1px solid var(--line);
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    gap:10px;
+    box-shadow:0 -10px 30px -5px rgba(0,0,0,.4);
+  }
+  .mobile-bar .btn{flex:1;padding:14px 12px;font-size:13px}
+  .mobile-bar .btn svg{width:16px;height:16px}
+  @media(max-width:960px){
+    .mobile-bar{display:flex}
+    footer{padding-bottom:120px}
+  }
+
+  /* ================= REVEAL ANIMATIONS ================= */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.4,0,.2,1),transform .8s cubic-bezier(.4,0,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+</style>
+</head>
+<body>
+
+<!-- ================= UTILITY BAR ================= -->
+<div class="utility">
+  <div class="wrap">
+    <div class="badges">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/></svg>CSLB #1014159</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>27 Years in Business</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg>Family Owned</span>
+    </div>
+    <div class="hours"><span class="dot"></span><strong>Open Today</strong> · 8am – 5pm</div>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap">
+    <a href="#" class="logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2v6M12 16v6M2 12h6M16 12h6M4.93 4.93l4.24 4.24M14.83 14.83l4.24 4.24M4.93 19.07l4.24-4.24M14.83 9.17l4.24-4.24"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+      </div>
+      <div class="logo-text"><b>SANDLER HVAC</b><span>Heating &amp; Air · Since 1998</span></div>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:5302763755" class="call-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014 2h3a2 2 0 012 1.7c.1 1.2.4 2.3.8 3.4a2 2 0 01-.5 2.1L8 10.5a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c1.1.4 2.2.7 3.4.8a2 2 0 011.7 2z"/></svg>
+        <span>(530) 276-3755</span>
+      </a>
+      <a href="#quote" class="btn btn-warm">Free Estimate</a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Marysville · Yuba City · Grass Valley</span>
+      <h1 class="headline">Stay <span class="cool">Cool.</span><br>Stay <span class="warm">Warm.</span><br>Stay Comfortable.</h1>
+      <p class="hero-sub">A family-owned HVAC crew with 27 years in the North Valley. Furnace and AC repair, new installs, ductless mini-splits, and whole house fans — all backed by real trade experience and real local relationships. <strong style="color:#fff">Top 10% of California HVAC contractors</strong>.</p>
+      <div class="hero-ctas">
+        <a href="#quote" class="btn btn-warm btn-lg">Get Free Estimate →</a>
+        <a href="tel:5302763755" class="btn btn-ghost btn-lg">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014 2h3a2 2 0 012 1.7c.1 1.2.4 2.3.8 3.4a2 2 0 01-.5 2.1L8 10.5a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c1.1.4 2.2.7 3.4.8a2 2 0 011.7 2z"/></svg>
+          Call (530) 276-3755
+        </a>
+      </div>
+
+      <div class="trust-row">
+        <div class="trust-item">
+          <div class="ti-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div><b>27 Years</b><small>In the Trade</small></div>
+        </div>
+        <div class="trust-item">
+          <div class="ti-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+          </div>
+          <div><b>Top 10%</b><small>CA Contractors</small></div>
+        </div>
+        <div class="trust-item">
+          <div class="ti-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/></svg>
+          </div>
+          <div><b>Licensed</b><small>CSLB #1014159</small></div>
+        </div>
+        <div class="trust-item">
+          <div class="ti-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 8v8M8 12h8"/><circle cx="12" cy="12" r="10"/></svg>
+          </div>
+          <div><b>Free</b><small>In-Home Quotes</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUOTE FORM -->
+    <div class="quote-card reveal" id="quote">
+      <div class="qc-head"><span class="ribbon">No Obligation</span></div>
+      <h3>Free In-Home Estimate</h3>
+      <p class="qsub">Takes 30 seconds. Gilbert calls you back personally.</p>
+      <form onsubmit="event.preventDefault();alert('Thanks! Gilbert will call you within one business day.')">
+        <div class="field">
+          <label>Your Name</label>
+          <input type="text" required placeholder="John Smith" />
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label>Phone</label>
+            <input type="tel" required placeholder="(530) 555-1234" />
+          </div>
+          <div class="field">
+            <label>Zip Code</label>
+            <input type="text" required placeholder="95901" />
+          </div>
+        </div>
+        <div class="field">
+          <label>What Do You Need?</label>
+          <select required>
+            <option value="">Choose a service…</option>
+            <option>AC not cooling / repair</option>
+            <option>Furnace not heating / repair</option>
+            <option>New AC system installation</option>
+            <option>New furnace installation</option>
+            <option>Ductless mini-split (Mitsubishi)</option>
+            <option>Whole house fan (Quiet Cool)</option>
+            <option>Maintenance / tune-up</option>
+            <option>Emergency — not sure what's wrong</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Project Details (optional)</label>
+          <textarea rows="2" placeholder="Age of current system, any symptoms, etc."></textarea>
+        </div>
+        <button type="submit" class="btn btn-warm">Request Free Estimate →</button>
+        <div class="finefoot">🔒 <span>Your info stays local.</span> <b>100% free.</b> <span>No spam.</span></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-item">
+      <div class="si-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/></svg></div>
+      <div><b>CSLB Licensed</b><small>#1014159 · C-20 HVAC</small></div>
+    </div>
+    <div class="strip-item">
+      <div class="si-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
+      <div><b>Licensed &amp; Bonded</b><small>Real protection</small></div>
+    </div>
+    <div class="strip-item">
+      <div class="si-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+      <div><b>Financing Available</b><small>Payment plans on installs</small></div>
+    </div>
+    <div class="strip-item">
+      <div class="si-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M2 12h20"/></svg></div>
+      <div><b>Free Estimates</b><small>In-home, no pressure</small></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= BRANDS STRIP ================= -->
+<div class="brands">
+  <div class="wrap">
+    <div class="brands-label">Installing &amp; Servicing the Brands You Trust</div>
+    <div class="brands-row">
+      <div class="brand-item">
+        <div class="bname">American Standard</div>
+        <div class="btag">Furnaces · Heat Pumps · AC</div>
+      </div>
+      <div class="brand-item">
+        <div class="bname">Mitsubishi</div>
+        <div class="btag">Ductless Mini-Splits</div>
+      </div>
+      <div class="brand-item">
+        <div class="bname">Quiet Cool</div>
+        <div class="btag">Whole House Fans</div>
+      </div>
+      <div class="brand-item">
+        <div class="bname">Honeywell</div>
+        <div class="btag">Thermostats &amp; Controls</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">What We Do</div>
+      <h2>Full-Service HVAC<br>For the North Valley</h2>
+      <p>Residential heating and cooling services across Yuba, Sutter, and Nevada counties. Real trade experience, real brands, real warranties — and Gilbert himself on every call.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="svc reveal">
+        <div class="ico cool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/></svg></div>
+        <h3>AC Repair &amp; Installation</h3>
+        <p>Central AC not cooling like it used to? We diagnose fast, fix honestly, and install new American Standard systems when it's time. No parts you don't need.</p>
+        <span class="more">Request Service</span>
+      </div>
+
+      <div class="svc reveal">
+        <div class="ico warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v4M12 2v4M16 2v4M6 10c0 0-2 4 0 8s6 2 6 2 4 0 6-2-2-8-2-8"/></svg></div>
+        <h3>Furnace Repair &amp; Installation</h3>
+        <p>Gas and electric furnaces, wall heaters, and heat pumps. We handle pilot lights, ignitors, thermocouples, blower motors, and full system replacements before winter hits.</p>
+        <span class="more">Request Service</span>
+      </div>
+
+      <div class="svc reveal">
+        <div class="ico cool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M2 10h20M6 14h.01M10 14h.01M14 14h.01"/></svg></div>
+        <h3>Ductless Mini-Splits</h3>
+        <p>Mitsubishi mini-split specialists. Perfect for additions, ADUs, garages, older homes without ducts, or zoned comfort where central air can't reach.</p>
+        <span class="more">Request Quote</span>
+      </div>
+
+      <div class="svc reveal">
+        <div class="ico warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+        <h3>Quiet Cool Whole House Fans</h3>
+        <p>Cut your AC bill in half during summer evenings. Quiet Cool whole house fans pull cool outdoor air through your home and flush out hot attic air — old-school efficient.</p>
+        <span class="more">Learn More</span>
+      </div>
+
+      <div class="svc reveal">
+        <div class="ico cool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11H3v10h6V11zM21 3h-6v18h6V3zM15 7H9v14h6V7z"/></svg></div>
+        <h3>Zoning &amp; Thermostats</h3>
+        <p>Zone dampers, smart thermostats, and multi-stage systems. Stop heating empty rooms and cooling the bedroom nobody uses until 10pm.</p>
+        <span class="more">Request Quote</span>
+      </div>
+
+      <div class="svc reveal">
+        <div class="ico warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+        <h3>Bi-Annual Maintenance</h3>
+        <p>Twice a year we tune your system — spring for cooling, fall for heating. Extends equipment life, keeps warranties valid, and catches problems before they strand you on a 100° day.</p>
+        <span class="more">Join Program</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="block dark" id="why">
+  <div class="wrap">
+    <div class="why-wrap">
+
+      <div class="why-stats reveal">
+        <div class="stat-card">
+          <div class="big warm">27</div>
+          <div class="lbl">Years Experience</div>
+          <div class="desc">Real trade experience since 1998. Not a call center, not a franchise — a tradesman who's seen every furnace made this century.</div>
+        </div>
+        <div class="stat-card">
+          <div class="big cool">10%</div>
+          <div class="lbl">Top of CA Contractors</div>
+          <div class="desc">BuildZoom score of 103 — ranking us above 90% of California's 336,000+ licensed contractors.</div>
+        </div>
+        <div class="stat-card">
+          <div class="big warm">$0</div>
+          <div class="lbl">Estimate Cost</div>
+          <div class="desc">Every in-home estimate is free. We'll tell you what it needs, what it doesn't, and what it'll actually cost.</div>
+        </div>
+        <div class="stat-card">
+          <div class="big cool">8+</div>
+          <div class="lbl">Cities Served</div>
+          <div class="desc">Marysville, Yuba City, Grass Valley, Browns Valley, Live Oak, Gridley, Penn Valley, Loma Rica.</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-head reveal" style="margin-bottom:40px">
+          <div class="kicker">Why Homeowners Call Us</div>
+          <h2>Experienced Tradesmen.<br>Honest Diagnoses.</h2>
+        </div>
+        <div class="why-list">
+          <div class="why-item reveal">
+            <div class="why-num">01</div>
+            <div>
+              <h4>Real Trade Experience, Not Call-Center Sales</h4>
+              <p>Gilbert has been installing and repairing HVAC for 27 years. When you call, you talk to a tradesman — not a dispatcher reading from a script. Diagnoses come from experience, not a commission.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <div class="why-num">02</div>
+            <div>
+              <h4>We'll Tell You When a Repair Isn't Worth It</h4>
+              <p>If your 22-year-old furnace is on its last leg, we'll say so. If it's got 5 good years left and needs a $180 part, we'll say that too. Honest is cheaper than dishonest — for everybody.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <div class="why-num">03</div>
+            <div>
+              <h4>Factory Brands, Real Warranties</h4>
+              <p>American Standard, Mitsubishi, Quiet Cool, Honeywell. Every install comes with the manufacturer warranty — which means something when you're installing systems meant to last 15–20 years.</p>
+            </div>
+          </div>
+          <div class="why-item reveal">
+            <div class="why-num">04</div>
+            <div>
+              <h4>Family Owned. Locally Operated. Fully Licensed.</h4>
+              <p>CSLB License #1014159, licensed and bonded. Same family, same phone number, same service area since 1998. When the big-name guys don't answer on a Saturday, we're still picking up.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="block tight">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="kicker">How It Works</div>
+      <h2>Simple Process.<br>No Surprises.</h2>
+      <p>Three steps from the first phone call to a comfortable home. No high-pressure sales, no bait-and-switch estimates.</p>
+    </div>
+    <div class="process">
+      <div class="step reveal">
+        <div class="step-n">1</div>
+        <h3>Call or Request a Quote</h3>
+        <p>Tell us what's going on — no cooling, no heat, strange noise, big bill. We'll schedule a time that works for you, usually within 24–48 hours for non-emergencies.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">2</div>
+        <h3>Free In-Home Assessment</h3>
+        <p>Gilbert shows up, looks at your actual equipment, and gives you a real diagnosis. You'll get a written estimate with parts, labor, and timeline — no pressure, no games.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">3</div>
+        <h3>Fixed or Installed Right</h3>
+        <p>Repair jobs done same-day when possible. New installs scheduled fast — especially before the summer heat or winter cold hits. Warranty paperwork and everything.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CURRENT SPECIALS ================= -->
+<section class="specials-section" id="specials">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="kicker">Current Offers</div>
+      <h2>Save Money.<br>Stay Comfortable.</h2>
+      <p>Real coupons we run year-round. Mention the offer when you call for your free estimate.</p>
+    </div>
+    <div class="specials-grid">
+      <div class="special reveal">
+        <div class="stamp">Free</div>
+        <div class="amount">FREE</div>
+        <div class="on">In-Home Estimate on any new install or major repair</div>
+        <div class="fine">No obligation · No trip fee</div>
+      </div>
+      <div class="special reveal">
+        <div class="stamp">Save</div>
+        <div class="amount">5% OFF</div>
+        <div class="on">Any HVAC repair over $100</div>
+        <div class="fine">Can't combine with other offers</div>
+      </div>
+      <div class="special reveal">
+        <div class="stamp">Best Deal</div>
+        <div class="amount">$100 OFF</div>
+        <div class="on">Complete Furnace &amp; AC system replacement</div>
+        <div class="fine">New installs only</div>
+      </div>
+      <div class="special reveal">
+        <div class="stamp">Save</div>
+        <div class="amount">$50 OFF</div>
+        <div class="on">Furnace OR Air Conditioner replacement</div>
+        <div class="fine">Single unit replacement</div>
+      </div>
+      <div class="special reveal">
+        <div class="stamp">Tune Up</div>
+        <div class="amount">$10 OFF</div>
+        <div class="on">Annual furnace or AC tune-up and cleaning</div>
+        <div class="fine">Bi-annual program available</div>
+      </div>
+      <div class="special reveal">
+        <div class="stamp">Now</div>
+        <div class="amount">0%</div>
+        <div class="on">Financing options available for qualified buyers</div>
+        <div class="fine">Ask about payment plans</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA BANNER ================= -->
+<section class="cta-banner">
+  <div class="wrap">
+    <div>
+      <h2>AC or Furnace Down?</h2>
+      <p>We answer the phone. Real tradesman, real advice, real service. Call right now — or request your free estimate online.</p>
+    </div>
+    <div class="btns">
+      <a href="tel:5302763755" class="btn btn-dark btn-lg">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014 2h3a2 2 0 012 1.7c.1 1.2.4 2.3.8 3.4a2 2 0 01-.5 2.1L8 10.5a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c1.1.4 2.2.7 3.4.8a2 2 0 011.7 2z"/></svg>
+        (530) 276-3755
+      </a>
+      <a href="#quote" class="btn btn-white btn-lg">Get Free Estimate</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST PROOF ================= -->
+<section class="block dark">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <div class="kicker">Verified Trust</div>
+      <h2>Why You Can Hire Us With Confidence</h2>
+      <p style="color:#94a3b8">Anybody can say they're "the best." We let the licensing board and public records speak for us.</p>
+    </div>
+    <div class="trust-proof-grid">
+      <div class="proof-card reveal">
+        <div class="proof-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <h4>CSLB #1014159</h4>
+        <p>Active California Contractors State License Board license — C-20 HVAC classification. Verify us anytime at cslb.ca.gov.</p>
+      </div>
+      <div class="proof-card reveal">
+        <div class="proof-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+        </div>
+        <h4>Top 10% of CA</h4>
+        <p>BuildZoom contractor score of 103 — ranking us above 90% of California's 336,000+ licensed contractors based on public record and work history.</p>
+      </div>
+      <div class="proof-card reveal">
+        <div class="proof-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>
+        </div>
+        <h4>12+ Permits Pulled</h4>
+        <p>Documented building permits for real HVAC installs across Yuba and Sutter counties. We do the paperwork so your system is legal, inspected, and warrantied.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICE AREA ================= -->
+<section class="area-section">
+  <div class="wrap">
+    <div class="area reveal">
+      <div>
+        <div class="kicker">Service Area</div>
+        <h3>Serving the North Valley</h3>
+        <p>Based in Marysville. We cover Yuba, Sutter, and Nevada counties — from downtown Yuba City to rural Penn Valley. One truck, one tradesman, one honest estimate.</p>
+        <div class="area-list">
+          <span>Marysville</span>
+          <span>Yuba City</span>
+          <span>Loma Rica</span>
+          <span>Browns Valley</span>
+          <span>Live Oak</span>
+          <span>Gridley</span>
+          <span>Penn Valley</span>
+          <span>Grass Valley</span>
+          <span>Olivehurst</span>
+          <span>Linda</span>
+        </div>
+      </div>
+      <div class="area-visual"><div class="pin"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq-section" id="faq">
+  <div class="wrap">
+    <div class="faq-grid">
+      <div class="sec-head reveal" style="margin-bottom:0">
+        <div class="kicker">Common Questions</div>
+        <h2>The Stuff<br>People Ask Us.</h2>
+        <p>Got a question we didn't cover? Call <a href="tel:5302763755" style="color:var(--warm-deep);font-weight:700">(530) 276-3755</a> — you'll get Gilbert, not an answering service.</p>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq" open>
+          <summary>How much does a new HVAC system cost?</summary>
+          <p>For a typical North Valley home, a new central AC runs $6,000–$12,000 installed depending on size, SEER rating, and whether ductwork needs work. A new furnace is usually $4,500–$9,000. A combined furnace-and-AC replacement runs $10,000–$18,000 for most homes. We'll give you an exact written quote after a free in-home estimate — no mystery numbers.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you offer financing?</summary>
+          <p>Yes. We have financing options for qualified buyers on new installs, with flexible payment plans to keep monthly costs manageable. Ask about it during your free estimate — we'll run through your options so you know exactly what you're getting into.</p>
+        </details>
+        <details class="faq">
+          <summary>What brands do you install?</summary>
+          <p>We install and service American Standard central systems, Mitsubishi ductless mini-splits, Quiet Cool whole house fans, and Honeywell thermostats and controls. All factory-warrantied and all proven in the Central Valley climate. We stick with brands that don't leave us — or you — hanging when it's time for parts.</p>
+        </details>
+        <details class="faq">
+          <summary>How long does a new install take?</summary>
+          <p>A standard furnace or AC swap-out is usually a one-day job. A full system replacement (both units) runs one to two days. Ductless mini-splits depend on how many indoor units you're adding but most single-zone installs are done in a day. We'll give you a clear timeline up front and stick to it.</p>
+        </details>
+        <details class="faq">
+          <summary>Are you licensed and bonded?</summary>
+          <p>Yes. CSLB License #1014159 (C-20 Warm Air Heating, Ventilating &amp; Air Conditioning) — active and verifiable at cslb.ca.gov. We're licensed and bonded, and our BuildZoom contractor score of 103 ranks us in the top 10% of California contractors based on public records.</p>
+        </details>
+        <details class="faq">
+          <summary>How often should I get HVAC maintenance?</summary>
+          <p>Twice a year — once in spring for your cooling system, once in fall for your heating system. Regular tune-ups extend equipment life by years, catch small problems before they become big ones, and keep manufacturer warranties valid. Ask about our bi-annual maintenance program.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you service my area?</summary>
+          <p>We cover Marysville, Yuba City, Loma Rica, Browns Valley, Live Oak, Gridley, Penn Valley, Grass Valley, Olivehurst, Linda, and surrounding communities. If you're not sure whether you're in our area, just call — if we can't get to you, we usually know someone we trust who can.</p>
+        </details>
+        <details class="faq">
+          <summary>Do you handle emergencies?</summary>
+          <p>We do our best for existing customers and prioritize no-heat-in-winter and no-AC-in-summer calls. We're a small family operation so we're not a 24/7 mega-franchise — but when you call, a real person answers during business hours, and we'll get to you as fast as humanly possible.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="cta-banner" style="background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff">
+  <div class="wrap">
+    <div>
+      <h2 style="color:#fff">Ready to Get<br>Comfortable Again?</h2>
+      <p style="color:#cbd5e1">Free estimate, no obligation, real tradesman. Call now or send us your info and Gilbert will get back to you within one business day.</p>
+    </div>
+    <div class="btns">
+      <a href="tel:5302763755" class="btn btn-warm btn-lg">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014 2h3a2 2 0 012 1.7c.1 1.2.4 2.3.8 3.4a2 2 0 01-.5 2.1L8 10.5a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c1.1.4 2.2.7 3.4.8a2 2 0 011.7 2z"/></svg>
+        (530) 276-3755
+      </a>
+      <a href="#quote" class="btn btn-ghost btn-lg">Get Free Estimate</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="foot-logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v6M12 16v6M2 12h6M16 12h6M4.93 4.93l4.24 4.24M14.83 14.83l4.24 4.24M4.93 19.07l4.24-4.24M14.83 9.17l4.24-4.24"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </div>
+          <div class="logo-text"><b>SANDLER HVAC</b><span>Heating &amp; Air</span></div>
+        </div>
+        <p>Family-owned Heating &amp; Air Conditioning contractor serving Marysville, Yuba City, and the North Valley since 1998. Licensed, bonded, and built on 27 years of trade experience.</p>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014 2h3a2 2 0 012 1.7c.1 1.2.4 2.3.8 3.4a2 2 0 01-.5 2.1L8 10.5a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c1.1.4 2.2.7 3.4.8a2 2 0 011.7 2z"/></svg>
+          <a href="tel:5302763755">(530) 276-3755</a>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+          <a href="mailto:hvacsandler@gmail.com">hvacsandler@gmail.com</a>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          12266 Fargo Way, Marysville, CA 95901
+        </div>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">AC Repair &amp; Install</a></li>
+          <li><a href="#services">Furnace Repair &amp; Install</a></li>
+          <li><a href="#services">Ductless Mini-Splits</a></li>
+          <li><a href="#services">Whole House Fans</a></li>
+          <li><a href="#services">Zoning &amp; Thermostats</a></li>
+          <li><a href="#services">Maintenance Plans</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#specials">Current Specials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#quote">Free Estimate</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Hours</h5>
+        <ul>
+          <li>Mon–Fri: 8am – 5pm</li>
+          <li>Saturday: By appointment</li>
+          <li>Sunday: Closed</li>
+          <li style="margin-top:12px;color:var(--warm-2)"><b>Emergency? Call direct.</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <div>© 2026 Sandler Heating &amp; Air Conditioning · CSLB License #1014159</div>
+      <div>27 years keeping the North Valley comfortable.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= MOBILE STICKY BAR ================= -->
+<div class="mobile-bar">
+  <a href="tel:5302763755" class="btn btn-warm">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3.1-8.7A2 2 0 014 2h3a2 2 0 012 1.7c.1 1.2.4 2.3.8 3.4a2 2 0 01-.5 2.1L8 10.5a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c1.1.4 2.2.7 3.4.8a2 2 0 011.7 2z"/></svg>
+    Call Now
+  </a>
+  <a href="#quote" class="btn btn-ghost" style="border:1px solid rgba(255,255,255,.25);color:#fff">Free Estimate</a>
+</div>
+
+<script>
+  // reveal-on-scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:.1,rootMargin:'0px 0px -80px 0px'});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
