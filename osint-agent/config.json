@@ -1,0 +1,29 @@
+{
+  "poll_interval_seconds": 60,
+  "dashboard_port": 8787,
+  "desktop_notifications": true,
+  "max_alerts_per_cycle": 8,
+  "major_event_score_threshold": 4,
+  "state_retention_hours": 48,
+  "gdelt_queries": [
+    {
+      "name": "US-Iran",
+      "query": "(Iran OR Tehran OR Iranian OR IRGC) sourcelang:english",
+      "timespan": "60min"
+    },
+    {
+      "name": "Major events",
+      "query": "(earthquake OR airstrike OR \"mass shooting\" OR coup OR explosion OR wildfire OR \"death toll\" OR invasion OR ceasefire OR \"state of emergency\" OR hostage) sourcelang:english",
+      "timespan": "60min"
+    }
+  ],
+  "rss_feeds": [
+    { "name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+    { "name": "Guardian World", "url": "https://www.theguardian.com/world/rss" },
+    { "name": "Guardian Iran", "url": "https://www.theguardian.com/world/iran/rss" },
+    { "name": "NPR World", "url": "https://feeds.npr.org/1004/rss.xml" },
+    { "name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml" },
+    { "name": "Times of Israel", "url": "https://www.timesofisrael.com/feed/" }
+  ]
+}
